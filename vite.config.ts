@@ -31,7 +31,8 @@ export default defineConfig({
   plugins: [
     viteStaticCopy({
       targets: [
-        { src: 'manifest.json', dest: '.' }
+        { src: 'manifest.json', dest: '.' },
+        { src: 'src/assets/icons', dest: 'assets' }
       ]
     })
   ]
